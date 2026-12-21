@@ -23,7 +23,7 @@ git submodule update --init
 apk=app/build/outputs/apk/release/app-release.apk
 sdk=${ANDROID_HOME:-${ANDROID_SDK_ROOT:?set ANDROID_HOME}}
 apksigner=$(find "$sdk"/build-tools -name apksigner -path "*/build-tools/*/apksigner" | sort -V | tail -1)
-"$apksigner" verify --print-certs "$apk" | grep -E 'Signer #1 certificate (DN|SHA-256)'
+bash "$apksigner" verify --print-certs "$apk" | grep -E 'Signer.*certificate (DN|SHA-256)'
 
 out="build/sett-$version.apk"
 cp "$apk" "$out"
