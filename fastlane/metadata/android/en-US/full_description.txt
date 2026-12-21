@@ -1,0 +1,12 @@
+Sett connects your phone to a Tunnet Direct network: an encrypted peer-to-peer mesh built on iroh. Every device gets a mesh IP and a name, and devices talk to each other directly, through NAT, with relays only as a fallback. There is no account and no coordination server.
+
+<ul>
+<li>Join a network with an invite code from any machine already in it</li>
+<li>See your mesh IP, your peers and whether each one is reached directly or through a relay</li>
+<li>Ping peers over the mesh</li>
+<li>Works with Android's Always-on VPN</li>
+</ul>
+
+Create a network and invite devices with the tunnet command-line tool on Linux, macOS or Windows (https://github.com/tunnetio/core).
+
+Sett is an independent client, not affiliated with the Tunnet project.

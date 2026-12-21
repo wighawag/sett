@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<clipPath id="plate"><rect width="256" height="256" rx="56"/></clipPath>
+<g clip-path="url(#plate)">
+<clipPath id="earth"><path d="M0 150 C 10 140, 34 92, 70 88 C 110 86, 124 130, 154 132 C 170 132, 178 122, 188 120 C 204 118, 230 134, 256 140 V256 H0 Z"/></clipPath>
+<rect width="256" height="256" fill="#f1e7d6"/>
+<path fill="#2b2420" d="M0 150 C 10 140, 34 92, 70 88 C 110 86, 124 130, 154 132 C 170 132, 178 122, 188 120 C 204 118, 230 134, 256 140 V256 H0 Z"/>
+<g clip-path="url(#earth)" fill="#f2a33a">
+<path fill="none" stroke="#f2a33a" stroke-width="20" stroke-linecap="round" d="M70 70 C 70 128, 72 166, 94 180 M124 186 C 164 188, 186 168, 186 100"/>
+<path d="M76 184 A30 19 0 1 0 136 184 A30 19 0 1 0 76 184 Z"/>
+</g>
+</g>
+</svg>

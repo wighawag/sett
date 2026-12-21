@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs><radialGradient id="glow" cx="18%" cy="82%" r="62%"><stop offset="0" stop-color="#f2a33a" stop-opacity="0.16"/><stop offset="1" stop-color="#f2a33a" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="640" fill="#16120f"/>
+<rect width="1280" height="640" fill="url(#glow)"/>
+<g transform="translate(96 160) scale(1.25)">
+<clipPath id="plate"><rect width="256" height="256" rx="56"/></clipPath>
+<g clip-path="url(#plate)">
+<clipPath id="earth"><path d="M0 150 C 10 140, 34 92, 70 88 C 110 86, 124 130, 154 132 C 170 132, 178 122, 188 120 C 204 118, 230 134, 256 140 V256 H0 Z"/></clipPath>
+<rect width="256" height="256" fill="#f1e7d6"/>
+<path fill="#2b2420" d="M0 150 C 10 140, 34 92, 70 88 C 110 86, 124 130, 154 132 C 170 132, 178 122, 188 120 C 204 118, 230 134, 256 140 V256 H0 Z"/>
+<g clip-path="url(#earth)" fill="#f2a33a">
+<path fill="none" stroke="#f2a33a" stroke-width="20" stroke-linecap="round" d="M70 70 C 70 128, 72 166, 94 180 M124 186 C 164 188, 186 168, 186 100"/>
+<path d="M76 184 A30 19 0 1 0 136 184 A30 19 0 1 0 76 184 Z"/>
+</g>
+</g>
+</g>
+<text x="470" y="320" font-family="Young Serif" font-size="210" fill="#f1e7d6">Sett</text>
+<rect x="478" y="352" width="120" height="6" fill="#f2a33a"/>
+<text x="476" y="414" font-family="Young Serif" font-size="34" fill="#a89c8c">Peer-to-peer mesh on your phone.</text>
+<text x="476" y="460" font-family="Young Serif" font-size="34" fill="#a89c8c">No account, no server.</text>
+</svg>

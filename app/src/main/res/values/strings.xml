@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sett</string>
+    <!-- Overrides tunnet-android's, which names Tunnet. -->
+    <string name="notification_channel_description">Shows whether Sett is connected to your mesh.</string>
+</resources>
