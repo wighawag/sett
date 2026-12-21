@@ -8,7 +8,7 @@
             <path fill="#000000" stroke="none" d="M 56 0 L 200 0 C 230.92795 0 256 25.072054 256 56 L 256 200 C 256 230.92795 230.92795 256 200 256 L 56 256 C 25.072054 256 0 230.92795 0 200 L 0 56 C -0 25.072054 25.072054 0 56 0 Z"/>
         </clipPath>
         <clipPath id="earth">
-            <path fill="#000000" stroke="none" d="M 0 150 C 10 140 34 92 70 88 C 110 86 124 130 154 132 C 170 132 178 122 188 120 C 204 118 230 134 256 140 L 256 256 L 0 256 Z"/>
+            <path fill="#000000" stroke="none" d="M 0 140 C 20 132 36 86 66 86 C 96 86 104 124 130 128 C 150 130 160 110 186 108 C 210 106 230 124 256 130 L 256 256 L 0 256 Z"/>
         </clipPath>
     </defs>
     <path fill="#16120f" stroke="none" d="M 0 0 L 1280 0 L 1280 640 L 0 640 Z"/>
@@ -16,10 +16,15 @@
     <g transform="matrix(1.25 0 0 1.25 96 160)">
         <g clip-path="url(#plate)">
             <path fill="#f1e7d6" stroke="none" d="M 0 0 L 256 0 L 256 256 L 0 256 Z"/>
-            <path fill="#2b2420" stroke="none" d="M 0 150 C 10 140 34 92 70 88 C 110 86 124 130 154 132 C 170 132 178 122 188 120 C 204 118 230 134 256 140 L 256 256 L 0 256 Z"/>
+            <path fill="#2b2420" stroke="none" d="M 0 140 C 20 132 36 86 66 86 C 96 86 104 124 130 128 C 150 130 160 110 186 108 C 210 106 230 124 256 130 L 256 256 L 0 256 Z"/>
             <g clip-path="url(#earth)">
-                <path fill="none" stroke="#f2a33a" stroke-width="20" stroke-linecap="round" d="M 70 70 C 70 128 72 166 94 180 M 124 186 C 164 188 186 168 186 100"/>
-                <path fill="#f2a33a" stroke="none" d="M 76 184 C 76 194.4934 89.43146 203 106 203 C 122.56854 203 136 194.4934 136 184 C 136 173.5066 122.56854 165 106 165 C 89.43146 165 76 173.5066 76 184 Z"/>
+                <path fill="none" stroke="#f2a33a" stroke-width="14" stroke-linecap="round" d="M 66 72 C 68 120 78 162 92 184"/>
+                <path fill="none" stroke="#f2a33a" stroke-width="14" stroke-linecap="round" d="M 132 116 C 132 140 136 152 140 166"/>
+                <path fill="none" stroke="#f2a33a" stroke-width="14" stroke-linecap="round" d="M 190 94 C 196 130 194 158 184 172"/>
+                <path fill="none" stroke="#f2a33a" stroke-width="14" stroke-linecap="round" d="M 104 184 C 124 166 156 160 176 172"/>
+                <path fill="none" stroke="#f2a33a" stroke-width="14" stroke-linecap="round" d="M 104 194 C 136 214 168 204 184 184"/>
+                <path fill="#f2a33a" stroke="none" d="M 77 188 C 77 194.07513 84.61116 199 94 199 C 103.38883 199 111 194.07513 111 188 C 111 181.92487 103.38883 177 94 177 C 84.61116 177 77 181.92487 77 188 Z"/>
+                <path fill="#f2a33a" stroke="none" d="M 168 178 C 168 183.52284 175.16344 188 184 188 C 192.83656 188 200 183.52284 200 178 C 200 172.47716 192.83656 168 184 168 C 175.16344 168 168 172.47716 168 178 Z"/>
             </g>
         </g>
     </g>

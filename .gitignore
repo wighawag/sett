@@ -5,3 +5,4 @@ local.properties
 *.local
 *.jks
 *.keystore
+__pycache__/
